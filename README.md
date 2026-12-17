@@ -26,7 +26,7 @@ Google Fonts: Playfair Display e DM Sans.
 ▶️ Como executar
 Clone o repositório:
 bash
-git clone https://github.com/bellvieiira/cadastro.git
+git clone https://github.com/bellvieiira/tela-de-cadastro.git
 Abra a pasta do projeto.
 Dê dois cliques no arquivo index.html para abrir no navegador.
 
